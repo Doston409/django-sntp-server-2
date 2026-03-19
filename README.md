@@ -1,0 +1,1 @@
+# django-sntp-server-2
